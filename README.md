@@ -26,9 +26,9 @@ Documentación personal para estudiar y ser referencia, contiene sql, python (nu
 ### Python
 
 - [Comandos conda (miniconda)](./python/conda.md)
-- [Conceptos basicos](./python/modulo_1/conceptos_basicos.ipynb)
+- [Conceptos basicos](./python/001_conceptos_basicos.ipynb)
+- [Tipos de datos](./python/002_tipos_dato.ipynb)
 
-### Snowflake
 
 ### Spark
 
@@ -37,6 +37,8 @@ Documentación personal para estudiar y ser referencia, contiene sql, python (nu
 - [Acciones](./pySpark/acciones.md)
 - [Avanzadas](./pySpark/avanzado.md)
 
+### Pandas
+
 ### WEB
 
 ### Linux
@@ -44,3 +46,9 @@ Documentación personal para estudiar y ser referencia, contiene sql, python (nu
 ### Docker
 
 - [Instalación Docker en Ubuntu](./docker/instalar_docker.md)
+
+### GO
+
+### Project Manager
+
+###
